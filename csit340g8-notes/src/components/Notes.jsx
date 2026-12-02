@@ -75,7 +75,7 @@ function Notes() {
 
   const handleDeleteNote = useCallback((id) => {
     setNotes((currentNotes) => currentNotes.filter((note) => note.id !== id))
-  }, [notes])
+  }, [])
 
   return (
     <div className="grid min-h-screen grid-cols-[420px_1fr]">
